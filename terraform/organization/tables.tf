@@ -7,7 +7,7 @@
 #tfsec:ignore:aws-dynamodb-enable-at-rest-encryption
 module "main_table" {
   source  = "terraform-aws-modules/dynamodb-table/aws"
-  version = "5.5.2"
+  version = "5.5.3"
 
   name         = format("%s-main", var.project)
   hash_key     = "PK"
@@ -45,7 +45,7 @@ module "main_table" {
 #tfsec:ignore:aws-dynamodb-enable-recovery
 module "connections_table" {
   source  = "terraform-aws-modules/dynamodb-table/aws"
-  version = "5.5.2"
+  version = "5.5.3"
 
   name         = format("%s-connections", var.project)
   hash_key     = "PK"
